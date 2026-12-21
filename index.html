@@ -1,12 +1,84 @@
 <!DOCTYPE html>
-<html lang='en'>
+<html lang="en">
 <head>
-    <meta charset='utf-8'>
-    <meta name='viewport' content='width=device-width, initial-scale=1'>
-    <title>Sundar Title</title>
-    <link rel='stylesheet' href='main.css'>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sundar Title</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #ff7e5f 0%, #feb47b 50%, #ff5e62 100%);
+      color: #431407;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      background-color: rgba(255, 251, 245, 0.95);
+      padding: 40px 48px;
+      border-radius: 16px;
+      border-top: 6px solid #ea580c;
+      box-shadow: 0 12px 32px rgba(154, 52, 18, 0.25);
+      max-width: 600px;
+      width: 100%;
+      text-align: center;
+    }
+
+    h1 {
+      background: linear-gradient(90deg, #c2410c, #ea580c, #f59e0b);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-size: 2.1rem;
+      margin-bottom: 14px;
+    }
+
+    p {
+      color: #7c2d12;
+      background-color: #ffedd5;
+      padding: 12px 18px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .sunset-btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #ea580c, #f97316, #f59e0b);
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 600;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(234, 88, 12, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .sunset-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(194, 65, 12, 0.45);
+      filter: brightness(1.06);
+    }
+
+    .sunset-btn:active {
+      transform: translateY(0);
+    }
+  </style>
 </head>
 <body>
+  <div class="container">
     <h1>Welcome to My Website</h1>
     <p>This is a sample webpage created using HTML v5.</p>
     <form action="#" method="post">
@@ -32,5 +104,7 @@
         <br>
         <button type="submit">Submit</button>
     </form>
+    <button type="button" class="sunset-btn">Get Started</button>
+  </div>
 </body>
 </html>
