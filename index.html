@@ -81,6 +81,29 @@
   <div class="container">
     <h1>Welcome to My Website</h1>
     <p>This is a sample webpage created using HTML v5.</p>
+    <form action="#" method="post">
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+        <br>
+        <div>
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="1" max="120" placeholder="Enter your age" required>
+        </div>
+        <br>
+        <div>
+            <label for="sex">Sex:</label>
+            <select id="sex" name="sex" required>
+                <option value="" disabled selected>Select your sex</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
     <button type="button" class="sunset-btn">Get Started</button>
   </div>
 </body>
